@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+
+body {
+  background-image: linear-gradient(135deg, #0c0f14, #1a1c1e);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.player-container {
+  background-color: #2a2a353d;
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  width: 350px;
+  text-align: center;
+}
+
+#visualizer {
+  width: 100%;
+  height: 100px;
+  background-color: #3a3a41;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.song-details h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.song-details h3 {
+  font-size: 16px;
+  color: #a0a0b0;
+  margin-bottom: 25px;
+}
+
+.progress-container, .volume-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 12px;
+}
+
+input[type="range"] {
+  flex: 1;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  margin: 0 15px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.controls button:hover {
+  transform: scale(1.1);
+}
+
+#play-pause {
+  font-size: 40px;
+}
+
+.upload-container {
+  margin: 15px 0;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+.custom-file-upload {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #4e4e64;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.custom-file-upload:hover {
+  background-color: #5e5e78;
+}
+
+.playlist-container {
+  margin-top: 15px;
+  text-align: left;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+}
+
+.playlist-container h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #a0a0b0;
+}
+
+#playlist {
+  list-style: none;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+#playlist li {
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#playlist li:hover, #playlist li.active {
+  background-color: #3e3e4f;
+}
